@@ -1,0 +1,409 @@
+{
+ "data": {
+  "years": [
+   1928,
+   2025
+  ],
+  "retirements": 69,
+  "start_years": [
+   1928,
+   1996
+  ],
+  "check": {
+   "file": "histretSP.xls",
+   "sha256": "28b8110916a15a4d",
+   "returns_compared": 686,
+   "returns_mismatch": 0,
+   "inflation_compared": 98,
+   "inflation_mismatch": 0
+  }
+ },
+ "baselines": {
+  "100% Stocks": {
+   "alloc": [
+    100,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "safemax": 0.03493218142530038,
+   "worst_start": 1929,
+   "fails_at_4pct": 5
+  },
+  "Classic 60/40": {
+   "alloc": [
+    60,
+    0,
+    0,
+    40,
+    0,
+    0,
+    0
+   ],
+   "safemax": 0.03731329953118966,
+   "worst_start": 1966,
+   "fails_at_4pct": 4
+  },
+  "All Cash": {
+   "alloc": [
+    0,
+    0,
+    100,
+    0,
+    0,
+    0,
+    0
+   ],
+   "safemax": 0.022134773476919847,
+   "worst_start": 1941,
+   "fails_at_4pct": 55
+  },
+  "All Gold": {
+   "alloc": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    100
+   ],
+   "safemax": 0.013040364549597908,
+   "worst_start": 1981,
+   "fails_at_4pct": 44
+  },
+  "Golden Butterfly": {
+   "alloc": [
+    20,
+    20,
+    20,
+    20,
+    0,
+    0,
+    20
+   ],
+   "safemax": 0.04316077927957006,
+   "worst_start": 1937,
+   "fails_at_4pct": 0
+  }
+ },
+ "winner": {
+  "alloc": [
+   8,
+   43,
+   0,
+   0,
+   18,
+   3,
+   28
+  ],
+  "safemax": 0.05114561255501659,
+  "worst_start": 1937,
+  "median_rate": 0.07648585207205455,
+  "generation_found": 38
+ },
+ "check_explicit": {
+  "rate": 0.05114561255501659,
+  "min_final_balance_at_rate": 1.1045168024532444e-15,
+  "min_final_balance_at_rate_plus_0.01pct": -0.010363249809852912
+ },
+ "check_grid": {
+  "portfolios": 230230,
+  "best_alloc": [
+   10,
+   35,
+   0,
+   0,
+   15,
+   15,
+   25
+  ],
+  "best_safemax": 0.05083459576129789,
+  "ga_beats_or_ties_grid": true
+ },
+ "check_seeds": [
+  {
+   "seed": 0,
+   "alloc": [
+    9,
+    41,
+    0,
+    0,
+    18,
+    5,
+    27
+   ],
+   "safemax": 0.0511621721707008
+  },
+  {
+   "seed": 1,
+   "alloc": [
+    9,
+    41,
+    0,
+    0,
+    18,
+    5,
+    27
+   ],
+   "safemax": 0.0511621721707008
+  },
+  {
+   "seed": 2,
+   "alloc": [
+    12,
+    39,
+    0,
+    0,
+    19,
+    4,
+    26
+   ],
+   "safemax": 0.05108685391060206
+  },
+  {
+   "seed": 3,
+   "alloc": [
+    12,
+    39,
+    0,
+    0,
+    21,
+    2,
+    26
+   ],
+   "safemax": 0.05107317227289445
+  },
+  {
+   "seed": 4,
+   "alloc": [
+    10,
+    41,
+    0,
+    0,
+    21,
+    1,
+    27
+   ],
+   "safemax": 0.051111111855253556
+  },
+  {
+   "seed": 5,
+   "alloc": [
+    11,
+    41,
+    0,
+    0,
+    17,
+    4,
+    27
+   ],
+   "safemax": 0.05109674583153392
+  },
+  {
+   "seed": 6,
+   "alloc": [
+    8,
+    43,
+    0,
+    0,
+    19,
+    2,
+    28
+   ],
+   "safemax": 0.0511308235629661
+  },
+  {
+   "seed": 7,
+   "alloc": [
+    8,
+    43,
+    0,
+    0,
+    18,
+    3,
+    28
+   ],
+   "safemax": 0.05114561255501659
+  }
+ ],
+ "search_space": {
+  "portfolios_1pct": 1705904746,
+  "seconds_per_portfolio": 6.284537315368652e-05,
+  "brute_force_hours": 29.780061201948563
+ },
+ "alone": {
+  "US Stocks": {
+   "safemax": 0.03493218142530038,
+   "fails_at_4pct": 5
+  },
+  "Small Caps": {
+   "safemax": 0.023748018182017053,
+   "fails_at_4pct": 4
+  },
+  "Cash": {
+   "safemax": 0.022134773476919847,
+   "fails_at_4pct": 55
+  },
+  "Gov Bonds": {
+   "safemax": 0.024065454847491695,
+   "fails_at_4pct": 42
+  },
+  "Corp Bonds": {
+   "safemax": 0.030766394326183603,
+   "fails_at_4pct": 30
+  },
+  "Real Estate": {
+   "safemax": 0.0315694145028013,
+   "fails_at_4pct": 49
+  },
+  "Gold": {
+   "safemax": 0.013040364549597908,
+   "fails_at_4pct": 44
+  }
+ },
+ "swaps": {
+  "gold -> US stocks": 0.03544706378957592,
+  "gold -> gov bonds": 0.0360424747426748,
+  "small caps -> US stocks": 0.04105623291706306
+ },
+ "corr_gold_stocks": -0.06942642432801857,
+ "holdout": {
+  "evolved on pre-1965 starts": {
+   "alloc": [
+    0,
+    49,
+    0,
+    0,
+    27,
+    24,
+    0
+   ],
+   "train": 0.0572099077373658,
+   "test": 0.03604848761597839
+  },
+  "100% Stocks": {
+   "alloc": [
+    100,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "train": 0.03493218142530038,
+   "test": 0.03858470962406515
+  },
+  "Classic 60/40": {
+   "alloc": [
+    60,
+    0,
+    0,
+    40,
+    0,
+    0,
+    0
+   ],
+   "train": 0.04114917873065301,
+   "test": 0.03731329953118966
+  },
+  "All Cash": {
+   "alloc": [
+    0,
+    0,
+    100,
+    0,
+    0,
+    0,
+    0
+   ],
+   "train": 0.022134773476919847,
+   "test": 0.035055677452620025
+  },
+  "All Gold": {
+   "alloc": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    100
+   ],
+   "train": 0.018535381695360353,
+   "test": 0.013040364549597908
+  },
+  "Golden Butterfly": {
+   "alloc": [
+    20,
+    20,
+    20,
+    20,
+    0,
+    0,
+    20
+   ],
+   "train": 0.04316077927957006,
+   "test": 0.049578642529316895
+  }
+ },
+ "stress": {
+  "0.5%/yr fees on everything": {
+   "winner_safemax": 0.048750923284167594,
+   "stocks_safemax": 0.03306184677176616
+  },
+  "small caps -3%/yr": {
+   "alloc": [
+    35,
+    17,
+    0,
+    0,
+    27,
+    6,
+    15
+   ],
+   "safemax": 0.0465013335921655
+  },
+  "gold = cash before 1975": {
+   "alloc": [
+    23,
+    8,
+    0,
+    0,
+    48,
+    0,
+    21
+   ],
+   "safemax": 0.04281411565689844
+  },
+  "both realistic": {
+   "alloc": [
+    40,
+    5,
+    0,
+    0,
+    28,
+    0,
+    27
+   ],
+   "safemax": 0.04166440272405167
+  },
+  "1946-2025 only": {
+   "alloc": [
+    61,
+    7,
+    0,
+    0,
+    1,
+    0,
+    31
+   ],
+   "safemax": 0.0580565924824836
+  }
+ },
+ "runtime_seconds": 26.88581347465515
+}
